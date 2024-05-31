@@ -1,4 +1,6 @@
-### Welcome to the TypeScript Tutorial from beginner to advance wiki!
+### Welcome to the TypeScript 
+
+A Tutorial from beginner to advance wiki!
 
 TypeScript is a programming language developed and maintained by Microsoft. It is a superset of JavaScript, meaning that it builds on top of JavaScript by adding additional features and capabilities. Here are some key aspects of TypeScript:
 
@@ -32,7 +34,7 @@ OS: Ubuntu 22.04.4 LTS or any latest version with LTS.
 **3. VS Code Extensions:**
    > Launch a development local Server with live reload feature for static & dynamic pages : **Live Server v5.7.9**
 
-## Example:
+### Example:
 
 **Install typescript in VS-Code IDE.** go to the Terminal window (using the keyboard shortcut: **Ctrl + `** - Back tick ) and type following command. In few second it will install. Now its ready for coding playground.
 
