@@ -1,7 +1,7 @@
 ### Welcome to the TypeScript Tutorial from beginner to advance wiki!
 
 ### **Primary Setup**
-OS: Ubuntu 22.04.4 LTS
+OS: Ubuntu 22.04.4 LTS or any latest version with LTS.
 
 **1. Setup the Last VS Code.**
    > Follow the link : https://code.visualstudio.com/download
