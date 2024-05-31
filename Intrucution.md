@@ -46,13 +46,13 @@ OS: Ubuntu 22.04.4 LTS or any latest version with LTS.
 [Step-1]
 > TypeScript code: main.ts  - the extensio should be .ts
 ```
-let user_name = "krishna Bihari Prasad 111"
+let user_name = "krishna Prasad"
 console.log(user_name)
 ```
 [Step-2]
 > go to the Terminal window (Ctrl+`)
 
-![image](https://github.com/knkrishnaprasad/TypeScriptTutorial/assets/15904916/0cbc69f7-5305-4f6e-8b4d-8747b2601b4a)
+![image](https://github.com/knkrishnaprasad/TypeScriptTutorial/assets/15904916/46330910-5197-4148-8f4b-56bf6c5499e9)
 
 ```
 tsc main.ts
@@ -81,6 +81,16 @@ tsc main.ts main.js
 </body>
 </html>
 ```
+[Sep-4]
+
+- Run the application by clicking "Go Live" : 
+![image](https://github.com/knkrishnaprasad/TypeScriptTutorial/assets/15904916/5947aba3-c1d2-40bc-a84c-248c402958dd)
+
+- In browser runtime application go to the Console window using CTRL+INS+i 
+
+![image](https://github.com/knkrishnaprasad/TypeScriptTutorial/assets/15904916/5346d8fe-42a6-4fe1-a101-2598ffee4b3a)
+
+
 
 
 
