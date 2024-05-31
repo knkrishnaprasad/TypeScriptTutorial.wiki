@@ -1,21 +1,22 @@
 ### Welcome to the TypeScript Tutorial from beginner to advance wiki!
+
 TypeScript is a programming language developed and maintained by Microsoft. It is a superset of JavaScript, meaning that it builds on top of JavaScript by adding additional features and capabilities. Here are some key aspects of TypeScript:
 
-    **Static Typing:** TypeScript introduces optional static typing to JavaScript. This means that you can define types for variables, function parameters, and return values. This helps catch errors at compile time rather than at runtime.
+> **Static Typing:** TypeScript introduces optional static typing to JavaScript. This means that you can define types for variables, function parameters, and return values. This helps catch errors at compile time rather than at runtime.
 
-    **Type Inference:** Even if you don't explicitly define types, TypeScript can infer them based on the assigned values. This helps in maintaining type safety without always requiring explicit type annotations.
+> **Type Inference:** Even if you don't explicitly define types, TypeScript can infer them based on the assigned values. This helps in maintaining type safety without always requiring explicit type annotations.
 
-    **Advanced Type Features:** TypeScript supports interfaces, enums, generics, tuples, and more advanced type constructs, which enable more robust and scalable code design.
+> **Advanced Type Features:** TypeScript supports interfaces, enums, generics, tuples, and more advanced type constructs, which enable more robust and scalable code design.
 
-    **Compatibility with JavaScript:** All JavaScript code is valid TypeScript code. You can gradually adopt TypeScript in your JavaScript projects without rewriting existing code.
+> **Compatibility with JavaScript:** All JavaScript code is valid TypeScript code. You can gradually adopt TypeScript in your JavaScript projects without rewriting existing code.
 
-    **Transpiling to JavaScript:** TypeScript code is compiled (or transpiled) into plain JavaScript, which can be run in any environment that supports JavaScript. This includes browsers, Node.js, and other JavaScript runtime environments.
+> **Transpiling to JavaScript:** TypeScript code is compiled (or transpiled) into plain JavaScript, which can be run in any environment that supports JavaScript. This includes browsers, Node.js, and other JavaScript runtime environments.
 
-    **Enhanced Tooling and IDE Support:** TypeScript improves developer productivity with better tooling support, including code completion, navigation, and refactoring. Popular IDEs like _Visual Studio Code provide excellent support for TypeScript._
+> **Enhanced Tooling and IDE Support:** TypeScript improves developer productivity with better tooling support, including code completion, navigation, and refactoring. Popular IDEs like _Visual Studio Code provide excellent support for TypeScript._
 
-    **Large Community and Ecosystem:** TypeScript has a growing community and a rich ecosystem of libraries and frameworks that support it, such as Angular, which is built with TypeScript.
+> **Large Community and Ecosystem:** TypeScript has a growing community and a rich ecosystem of libraries and frameworks that support it, such as Angular, which is built with TypeScript.
 
-    **Improved Code Maintainability:** By using TypeScript's type system and additional features, developers can write more maintainable and less error-prone code, making it easier to work on large codebases.
+>  **Improved Code Maintainability:** By using TypeScript's type system and additional features, developers can write more maintainable and less error-prone code, making it easier to work on large codebases.
 
 
 ### **Primary Setup**
