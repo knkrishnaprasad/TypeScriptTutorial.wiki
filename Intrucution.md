@@ -1,4 +1,4 @@
-### Welcome to the TypeScript 
+### 1.Welcome to the TypeScript 
 
 A Tutorial from beginner to advance wiki!
 
@@ -21,7 +21,7 @@ TypeScript is a programming language developed and maintained by Microsoft. It i
 >  **Improved Code Maintainability:** By using TypeScript's type system and additional features, developers can write more maintainable and less error-prone code, making it easier to work on large codebases.
 
 
-### **Primary Setup**
+### 2. **Primary Setup**
 OS: Ubuntu 22.04.4 LTS or any latest version with LTS.
 
 **1. Setup the Last VS Code.**
@@ -34,7 +34,7 @@ OS: Ubuntu 22.04.4 LTS or any latest version with LTS.
 **3. VS Code Extensions:**
    > Launch a development local Server with live reload feature for static & dynamic pages : **Live Server v5.7.9**
 
-### Example:
+### 3. Example:
 
 **Install typescript in VS-Code IDE.** go to the Terminal window (using the keyboard shortcut: **Ctrl + `** - Back tick ) and type following command. In few second it will install. Now its ready for coding playground.
 
