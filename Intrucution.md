@@ -40,11 +40,13 @@ OS: Ubuntu 22.04.4 LTS or any latest version with LTS.
 
 
 **Ex-1**
+[Step-1]
 > TypeScript code: main.ts  - the extensio should be .ts
 ```
 let user_name = "krishna Bihari Prasad 111"
 console.log(user_name)
 ```
+[Step-2]
 > go to the Terminal window (Ctrl+`)
 
 ![image](https://github.com/knkrishnaprasad/TypeScriptTutorial/assets/15904916/0cbc69f7-5305-4f6e-8b4d-8747b2601b4a)
@@ -56,7 +58,7 @@ or
 ```
 tsc main.ts main.js
 ```
-
+[Step-3]
 > file index.html : create a html file and add script **main.js**
 ```
 <!DOCTYPE html>
