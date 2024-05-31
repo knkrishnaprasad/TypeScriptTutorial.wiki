@@ -30,12 +30,36 @@ OS: Ubuntu 22.04.4 LTS or any latest version with LTS.
    > Follow the link : https://nodejs.org/en/download/package-manager
 
 **3. VS Code Extensions:**
-   > Launch a development local Server with live reload feature for static & dynamic pages :** Live Server v5.7.9**
+   > Launch a development local Server with live reload feature for static & dynamic pages : **Live Server v5.7.9**
 
-##Example:
+## Example:
 
-**Install typescript in VS-Code IDE.**
-![image](https://github.com/knkrishnaprasad/TypeScriptTutorial/assets/15904916/5f9c945f-d06e-4fb1-b57f-c420d0f12201)
+**Install typescript in VS-Code IDE.** go to the Terminal window (using the keyboard shortcut: **Ctrl + `** - Back tick ) and type following command. In few second it will install. Now its ready for coding playground.
+
+![image](https://github.com/knkrishnaprasad/TypeScriptTutorial/assets/15904916/c2f2dd77-ec2f-441c-b006-f18afd55f833)
+
+
+**Ex-1**
+
+> file index.html
+```
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">  
+    <title>Ex-1</title>
+    <style>
+        body { background-color: #000;}
+    </style>
+    <script src="main.js" defer></script>
+</head>
+
+<body>
+    
+</body>
+</html>
+```
 
 
 
