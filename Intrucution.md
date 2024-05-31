@@ -31,3 +31,11 @@ OS: Ubuntu 22.04.4 LTS or any latest version with LTS.
 
 **3. VS Code Extensions:**
    > Launch a development local Server with live reload feature for static & dynamic pages :** Live Server v5.7.9**
+
+##Example:
+
+**Install typescript in VS-Code IDE.**
+![image](https://github.com/knkrishnaprasad/TypeScriptTutorial/assets/15904916/5f9c945f-d06e-4fb1-b57f-c420d0f12201)
+
+
+
