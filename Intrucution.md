@@ -10,5 +10,5 @@ OS: Ubuntu 22.04.4 LTS
 **2. To Install NodeJS**
    > Follow the link : https://nodejs.org/en/download/package-manager
 
-**3. VS Code Extensions: **
+**3. VS Code Extensions:**
    > Launch a development local Server with live reload feature for static & dynamic pages :** Live Server v5.7.9**
