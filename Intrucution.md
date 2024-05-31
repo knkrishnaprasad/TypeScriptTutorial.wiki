@@ -1,4 +1,4 @@
-### Welcome to the Type Script Tutorial from beginner to advance wiki!
+### Welcome to the TypeScript Tutorial from beginner to advance wiki!
 
 ### **Primary Setup**
 OS: Ubuntu 22.04.4 LTS
