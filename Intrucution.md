@@ -40,6 +40,7 @@ OS: Ubuntu 22.04.4 LTS or any latest version with LTS.
 
 
 **Ex-1**
+
 [Step-1]
 > TypeScript code: main.ts  - the extensio should be .ts
 ```
