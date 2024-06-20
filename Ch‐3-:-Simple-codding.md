@@ -298,7 +298,7 @@ after saving the pro2.ts: it will not able to compile and not able to generate t
 
 ******OR******
 
-make the setting tsconfig.json commented. : overriding the tsconfig.jeson
+make the setting tsconfig.json commented. : overriding the tsconfig.json
 
 ```
 // "noEmitOnError": true,
