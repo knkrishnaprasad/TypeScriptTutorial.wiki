@@ -102,4 +102,6 @@ tsc main.ts main.js
 ![image](https://github.com/knkrishnaprasad/TypeScriptTutorial/assets/15904916/30e1c38b-b8fe-4c9a-99eb-81a6c07a42eb)
 
 
+![image](https://github.com/knkrishnaprasad/TypeScriptTutorial/assets/15904916/209331e7-4524-46af-8102-8866e04915b9)
+
 
