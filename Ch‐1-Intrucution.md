@@ -91,7 +91,7 @@ tsc main.ts main.js
 ![image](https://github.com/knkrishnaprasad/TypeScriptTutorial/assets/15904916/5346d8fe-42a6-4fe1-a101-2598ffee4b3a)
 
 
-## Go Live Server Installation.
+### 4. Go Live Server Installation.
 
 1. Open Visual Code.
 
