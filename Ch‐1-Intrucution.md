@@ -91,6 +91,15 @@ tsc main.ts main.js
 ![image](https://github.com/knkrishnaprasad/TypeScriptTutorial/assets/15904916/5346d8fe-42a6-4fe1-a101-2598ffee4b3a)
 
 
+## Go Live Server Installation.
+
+1. Open Visual Code.
+
+2. Click on the Extensions icon 
+
+3. Search Live Server and Install.
+
+![image](https://github.com/knkrishnaprasad/TypeScriptTutorial/assets/15904916/30e1c38b-b8fe-4c9a-99eb-81a6c07a42eb)
 
 
 
